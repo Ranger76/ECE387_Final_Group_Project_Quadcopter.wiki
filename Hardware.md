@@ -12,9 +12,11 @@
 ![](https://i.imgur.com/h1zhvur.jpg)
 ![](https://images-na.ssl-images-amazon.com/images/I/71YCNa7JqKL._SL1000_.jpg)
 ## Blades
-![](https://images-na.ssl-images-amazon.com/images/I/61RqpVMEHkL._SL1000_.jpg)
+![](https://m.media-amazon.com/images/S/aplus-seller-content-images-us-east-1/ATVPDKIKX0DER/ABHM9R5FW478J/B00YACIDNU/dMn5q8PtT8G5._UX300_TTW__.jpg)
 ## Motors
+![](https://ae01.alicdn.com/kf/HTB1oEisQVXXXXXAXVXXq6xXFXXXq/4X-LHI-MT2204-2300KV-Motor-F-Mini-Multirotor-Quadcopter-Multirotor-Dron-drone-quadrocopter-quadcopter.jpg_640x640.jpg)
 ## ESC
+![](https://des.gbtcdn.com/uploads/pdm-desc-pic/Electronic/image/2016/02/19/1455865935276015.jpg)
 ## Battery
 ![](https://hobbyking.com/media/catalog/product/cache/1/image/565x414/9df78eab33525d08d6e5fb8d27136e95/legacy/catalog/63534_1__8.jpg)
 ## Arduino Uno
