@@ -4,7 +4,7 @@ You can purchase this module on Amazon,this is used as our Quadcopter for the fi
 Link to the website:
 https://www.amazon.com/LHI-Carbon-Quadcopter-Controller-Propeller/dp/B00YACIDNU/ref=sr_1_1?ie=UTF8&qid=1525550636&sr=8-1&keywords=lhi+250mm+pro+pure+carbon+fiber+quadcopter+frame+kit&dpID=510dP3vUeCL&preST=_SY300_QL70_&dpSrc=srch
 
-MT2204 2300KV Motor
+_MT2204 2300KV Motor_
 ************************
 .Brushless Electric Motor
 
@@ -20,7 +20,7 @@ MT2204 2300KV Motor
 
 The Four motors on our Quadcopter are used to drive our copter,the motors can be set in different speeds.We designed a closed loop system of motor speed control, adopted the algorithm of PWM to control the armature voltage, and motor speed is controlled by regulating, of armature voltage.The motors have good speed control response and wide speed control range.
 
-CC3D Flight Controller
+_CC3D Flight Controller_
 ************************
 .Powerful STM32 32-bit microcontroller running at 90MIPs with 128KB Flash and 20KB RAM
 
@@ -40,7 +40,7 @@ CC3D Flight Controller
 
 .4Mbits on-board EEPROM for configuration storage
 
-Simonk 12A ESC
+_Simonk 12A ESC_
 ************************
 .Input Voltage: DC 6-16.8V(2-4S Lipo)
 
