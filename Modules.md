@@ -21,6 +21,7 @@ _MT2204 2300KV Motor_
 .Precise balanced rotor, smoothness for best reliability and maximum RPM.
 
 The Four motors on our Quadcopter are used to drive our copter,the motors can be set in different speeds.We designed a closed loop system of motor speed control, adopted the algorithm of PWM to control the armature voltage, and motor speed is controlled by regulating, of armature voltage.The motors have good speed control response and wide speed control range.
+![](https://images-na.ssl-images-amazon.com/images/I/61Cfc7R2uyL._SL1074_.jpg)
 
 _CC3D Flight Controller_
 ************************
@@ -43,6 +44,7 @@ _CC3D Flight Controller_
 .4Mbits on-board EEPROM for configuration storage
 
 It's basically a circuit board with sensors that detects orientation changes of your drone. It also receives user commands, and controls the motors in order to keep the quadcopter in the air.
+![](https://image.getfpv.com/catalog/product/cache/1/image/1800x/040ec09b1e35df139433887a97daa66f/c/c/cc3d_1_7.jpg)
 
 _Simonk 12A ESC_
 ************************
@@ -53,3 +55,4 @@ _Simonk 12A ESC_
 .With SimonK updated firmware for multicopter
 
 ESC stands for "Electronic speed controllers" which are used to control the speed of our brushless motor.For the size of ESC depends on your multi-rotor setup.For our project,we are using 12A ESC.The size of the ESC is the amount of amps provided to your motor.With every ESC,there is a servo connector.It is a three wire connector with signal,5V power output and ground.
+![](https://images-na.ssl-images-amazon.com/images/I/71Bsn6yyMdL._SL1500_.jpg)
