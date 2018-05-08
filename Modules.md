@@ -4,6 +4,7 @@ You can purchase this module on Amazon,this is used as our Quadcopter for the fi
 Link to the website:
 https://www.amazon.com/LHI-Carbon-Quadcopter-Controller-Propeller/dp/B00YACIDNU/ref=sr_1_1?ie=UTF8&qid=1525550636&sr=8-1&keywords=lhi+250mm+pro+pure+carbon+fiber+quadcopter+frame+kit&dpID=510dP3vUeCL&preST=_SY300_QL70_&dpSrc=srch
 
+![](https://images-na.ssl-images-amazon.com/images/I/71%2BgYftzquL._SL1500_.jpg)
 
 _MT2204 2300KV Motor_
 ************************
