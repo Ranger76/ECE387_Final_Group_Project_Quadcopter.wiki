@@ -22,7 +22,30 @@ The Four motors on our Quadcopter are used to drive our copter,the motors can be
 
 CC3D Flight Controller
 ************************
+.Powerful STM32 32-bit microcontroller running at 90MIPs with 128KB Flash and 20KB RAM
+
+.3-axis high-performance MEMs gyros and 3-axis high-performance MEMs accelerometer
+
+.Tiny 36mmx36mm 4 layer PCB for superior electrical noise reduction and flight performance.
+
+.Software support for Windows, Mac and Linux
+
+.Direct high speed USB support with no drivers required, a truly plug and play device.
+
+.Spektrum satellite receiver support
+
+.Futaba S-BUS hardware support
+
+.Innovative Flexi-port technology for superior port flexibility
+
+.4Mbits on-board EEPROM for configuration storage
 
 Simonk 12A ESC
 ************************
+.Input Voltage: DC 6-16.8V(2-4S Lipo)
+
+.BEC: 5V 2A
+
+.With SimonK updated firmware for multicopter
+
 ESC stands for "Electronic speed controllers" which are used to control the speed of our brushless motor.For the size of ESC depends on your multi-rotor setup.For our project,we are using 12A ESC.The size of the ESC is the amount of amps provided to your motor.With every ESC,there is a servo connector.It is a three wire connector with signal,5V power output and ground.
