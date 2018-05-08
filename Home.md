@@ -5,3 +5,9 @@ Introduction
 For the final project, we are using flex sensors which placed on the gloves, blue tooth modules to send the signals to change the speed of the Quadcopter, when we flex different fingers, the blades on the copter should change in different speeds.
 
 As we were introduced to various types of embedded system throughout this semester,we are using "Arduino" as our chip.
+
+Team members:
+Tantiyartyanontha,Takdanai
+Samuel Bray
+Tae Won
+Yuyang Wang
