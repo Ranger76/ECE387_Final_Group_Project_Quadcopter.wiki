@@ -7,6 +7,7 @@ For the final project, we are using flex sensors which placed on the gloves, blu
 As we were introduced to various types of embedded system throughout this semester,we are using "Arduino" as our chip.
 
 Team members:
+
 Tantiyartyanontha,Takdanai
 
 Samuel Bray
