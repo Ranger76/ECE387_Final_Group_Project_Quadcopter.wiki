@@ -8,6 +8,9 @@ As we were introduced to various types of embedded system throughout this semest
 
 Team members:
 Tantiyartyanontha,Takdanai
+
 Samuel Bray
+
 Tae Won
+
 Yuyang Wang
