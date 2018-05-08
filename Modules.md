@@ -3,7 +3,7 @@ _LHI 250mm Pro Pure Carbon Fiber Quadcopter Frame Kit and 6030 CF Propeller Prop
 You can purchase this module on Amazon,this is used as our Quadcopter for the final project
 Link to the website:
 https://www.amazon.com/LHI-Carbon-Quadcopter-Controller-Propeller/dp/B00YACIDNU/ref=sr_1_1?ie=UTF8&qid=1525550636&sr=8-1&keywords=lhi+250mm+pro+pure+carbon+fiber+quadcopter+frame+kit&dpID=510dP3vUeCL&preST=_SY300_QL70_&dpSrc=srch
-![](https://www.amazon.com/LHI-Carbon-Quadcopter-Controller-Propeller/dp/B00YACIDNU/ref=sr_1_1?ie=UTF8&qid=1525550636&sr=8-1&keywords=lhi+250mm+pro+pure+carbon+fiber+quadcopter+frame+kit&dpID=510dP3vUeCL&preST=_SY300_QL70_&dpSrc=srch)
+
 
 _MT2204 2300KV Motor_
 ************************
