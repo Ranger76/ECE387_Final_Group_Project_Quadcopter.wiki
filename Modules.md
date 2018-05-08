@@ -44,7 +44,7 @@ _CC3D Flight Controller_
 .4Mbits on-board EEPROM for configuration storage
 
 It's basically a circuit board with sensors that detects orientation changes of your drone. It also receives user commands, and controls the motors in order to keep the quadcopter in the air.
-![](https://image.getfpv.com/catalog/product/cache/1/image/1800x/040ec09b1e35df139433887a97daa66f/c/c/cc3d_1_7.jpg)
+![](https://images-na.ssl-images-amazon.com/images/I/81Owv0DtsQL._SL1500_.jpg)
 
 _Simonk 12A ESC_
 ************************
