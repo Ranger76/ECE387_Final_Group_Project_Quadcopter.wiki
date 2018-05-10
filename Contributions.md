@@ -1,4 +1,4 @@
-### Takdanai T
+### Takdanai Tantiyartyanontha
 *contributions here*
 ### Samuel Bray
 *contributions here*
