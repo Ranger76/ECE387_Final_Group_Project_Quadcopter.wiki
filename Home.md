@@ -7,6 +7,8 @@ For the final project, we are using flex sensors which placed on the gloves, Blu
 
 As we were introduced to various types of embedded system throughout this semester, we are using "Arduino Uno" as our chip.
 
+*add video of quadcopter here*
+
 ### Team Members:
 
 Tantiyartyanontha, Takdanai
