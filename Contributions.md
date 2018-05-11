@@ -5,4 +5,4 @@
 ### Tae Won
 *I modified Tak's code for flex sensors so that it can utilize Bluetooth module to send data. I wrote the code for quadcopter, which would vary the motor's speeds based on readings from Bluetooth. I worked with Tak to test and debug the entire embedded system, making sure that it was ready and functional for demo.*
 ### Yuyang Wang
-*_I helped Takdanai with wiring the quad copter and soldering.Wiring up the flex sensors to gloves. I worked with Tak to on fixing the motors,ESCS,input pings signed for each motors once we tested the copter has some broken parts._ *
+_I helped Takdanai with wiring the quad copter and soldering.Wiring up the flex sensors to gloves. I worked with Tak to on fixing the motors,ESCS,input pings signed for each motors once we tested the copter has some broken parts._ 
