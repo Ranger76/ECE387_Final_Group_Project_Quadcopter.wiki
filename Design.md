@@ -16,7 +16,7 @@ The Bluetooth chip is powered through connecting the Bluetooth Vcc and ground to
 
 **Brushless Motor/Bluetooth Module**
 
-As mentioned, the slave Bluetooth on the quadcopter is connected to another Arduino UNO board (i.e. pins 2 and 3) on the quadcopter. The slave Bluetooth is also powered by the Arduino Uno board 5V Vcc and ground. The slave Bluetooth registers the signals sent from the master Bluetooth. The Arduino UNO then determines the appropriate PWM signal to send via the output pins (i.e. pins 6, 9, 10, and 11) to the ESC PWM signal pin on the ESCs. According to the signal sent to the ESCs by the Arduino UNO board, the speed of the brushless motors were altered. A 3s LiHV battery is placed in the quadcopter frame and wired to all four ESCs to supply the ESCs with power.
+As mentioned, the slave Bluetooth on the quadcopter is connected to another Arduino UNO board (i.e. pins 2 and 3) on the quadcopter. The slave Bluetooth is also powered by the Arduino Uno board 5V Vcc and ground. The slave Bluetooth registers the signals sent from the master Bluetooth. The Arduino UNO then determines the appropriate PWM signal to send via the output pins (i.e. pins 6, 9, 10, and 11) to the ESC PWM signal pin on the ESCs. According to the signal sent to the ESCs by the Arduino UNO board, the speed of the brushless motors were altered. A 3s LiHV battery is placed in the quadcopter frame and wired to all four ESCs to supply the ESCs with power. It was planed that the Arduino UNO board on the quadcopter would be powered by a 9V battery. Although, we did not incorporated this into our prototype yet.
 
 ![](https://github.com/Ranger76/ECE387_Final_Group_Project_Quadcopter/blob/master/Fritzing_Schematic/QuadCopter_Motor_ESC_BLUETOOTH_bb.png?raw=true)
 
