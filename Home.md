@@ -7,7 +7,7 @@ For the final project, we are using flex sensors attached on gloves, Bluetooth m
 
 For our final project, we are using "Arduino Uno" as our main chip to bring all the components together.
 
-### Team Members:
+# Team Members:
 
 Tantiyartyanontha, Takdanai
 
