@@ -6,4 +6,4 @@ The brushless motor-Bluetooth module embedded on the quadcopter frame was also s
 
 The following is a video of the system in operation.
 
-![](https://www.youtube.com/watch?v=bUKa7L3Vik0&feature=youtu.be)
+[![alt text](http://example.com/exampl.png)](https://www.youtube.com/watch?v=bUKa7L3Vik0&feature=youtu.be)
