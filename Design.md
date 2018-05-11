@@ -11,8 +11,10 @@ A 3s LiHV battery is placed in the quadcopter frame and wired to all four ESCs t
 
 Flex Sensor/Bluetooth (Glove) Module
 
-![](https://github.com/Ranger76/ECE387_Final_Group_Project_Quadcopter/blob/master/Flex_Sensor_Bluetooth_Glove_Module.JPG?raw=true)
+![](https://github.com/Ranger76/ECE387_Final_Group_Project_Quadcopter/blob/master/Fritzing_Schematic/Flex_Sensor_Bluetooth_Glove_Module.JPG?raw=true)
 
 Brushless Motor/Bluetooth Module
+
+![](https://github.com/Ranger76/ECE387_Final_Group_Project_Quadcopter/blob/master/Fritzing_Schematic/QuadCopter_Motor_ESC_BLUETOOTH_bb.png?raw=true)
 
 
