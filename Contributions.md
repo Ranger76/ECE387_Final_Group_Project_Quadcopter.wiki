@@ -3,6 +3,6 @@
 ### Samuel Bray
 *contributions here*
 ### Tae Won
-*contributions here*
+*I modified Tak's code for flex sensors so that it can utilize Bluetooth module to send data. I wrote the code for quadcopter, which would vary the motor's speeds based on readings from Bluetooth. I worked with Tak to test and debug the entire embedded system, making sure that it was ready and functional for demo. *
 ### Yuyang Wang
 *contributions here*
