@@ -4,3 +4,6 @@ We successfully developed a glove module using the flex sensors and Bluetooth ch
 
 The brushless motor-Bluetooth module embedded on the quadcopter frame was also successfully developed. The slave Bluetooth on the quadcopter is connected to another Arduino, which registers the signal sent to the slave Bluetooth. According to the signal received by the slave Bluetooth, the speed was successfully altered. Moreover, we managed to generate enough thrust to have the quadcopter lift off the ground.
 
+The following is a video of the system in operation.
+
+![](https://www.youtube.com/watch?v=bUKa7L3Vik0&feature=youtu.be)
