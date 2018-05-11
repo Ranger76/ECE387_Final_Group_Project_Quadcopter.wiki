@@ -1,4 +1,4 @@
-Conclusion
+**Conclusion**
 
 We successfully developed a glove module using the flex sensors and Bluetooth chip connected to an Arduino board that can register the user input through the flexing of the flex sensors and send out programmed signals through the master Bluetooth to the slave Bluetooth on the quadcopter.
 
