@@ -1,4 +1,4 @@
-Circuit Schematic
+**Circuit Schematic**
 
 The 6 flex sensors on the glove module were connected to 33 kOhms resistors in a simple series connection setup. The 5V Vcc on the Arduino is connected to the further end of the 33 kOhms resistors and the ground on the Arduino is connected to the further end of the flex sensors. Utilizing the simple voltage division between 2 resistors in series and the variable resistance of the flex sensors, the voltage at the shared node between the 33 kOhms resistors and the flex sensors can varied through flexing of the sensors. The voltage at the shared node can be read via the input pins on the Arduino (i.e. pins A0 to A5).
 
@@ -9,11 +9,11 @@ The brushless motor-Bluetooth module embedded on the quadcopter frame was also s
 A 3s LiHV battery is placed in the quadcopter frame and wired to all four ESCs to supply the ESCs with power. The slave Bluetooth on the quadcopter is connected to another Arduino, which registers the signal sent to the slave Bluetooth. PWM signals is then from the Arduino
 
 
-Flex Sensor/Bluetooth (Glove) Module
+**Flex Sensor/Bluetooth (Glove) Module**
 
 ![](https://github.com/Ranger76/ECE387_Final_Group_Project_Quadcopter/blob/master/Fritzing_Schematic/Flex_Sensor_Bluetooth_Glove_Module.JPG?raw=true)
 
-Brushless Motor/Bluetooth Module
+**Brushless Motor/Bluetooth Module**
 
 ![](https://github.com/Ranger76/ECE387_Final_Group_Project_Quadcopter/blob/master/Fritzing_Schematic/QuadCopter_Motor_ESC_BLUETOOTH_bb.png?raw=true)
 
