@@ -7,8 +7,6 @@ For the final project, we are using flex sensors attached on gloves, Bluetooth m
 
 For our final project, we are using "Arduino Uno" as our main chip to bring all the components together.
 
-*add video of quadcopter here*
-
 ### Team Members:
 
 Tantiyartyanontha, Takdanai
