@@ -38,10 +38,10 @@ Specification: 3000mAh
 
 ![](https://hobbyking.com/media/catalog/product/cache/1/image/565x414/9df78eab33525d08d6e5fb8d27136e95/legacy/catalog/63534_1__8.jpg)
 ## Arduino Uno
-An Arduino Uno was chosen to serve as the brain of the Quadcopter, and outputs to the ESCs to control the motor speed It also provides a common ground for everything on the quadcopter. The Uno was chosen due to its light weight, familiarity with the coding, and ability to respond moderately quickly for a looping task with only 5v input. The Uno connected with the quadcopter receives input from the HC-05 Bluetooth Module.
+An Arduino Uno was chosen to serve as the brain of the Quadcopter, and outputs PWM signal to the ESCs to control the motor speed It also provides a common ground for everything on the quadcopter. The Arduino Uno was chosen due to its light weight, familiarity with the coding, and ability to respond moderately quickly for a looping task with only 5V input. The Uno connected with the quadcopter receives input from the HC-05 Bluetooth Module.
 
 ![](https://camo.githubusercontent.com/84563dc257019016f2e533b01c3d8c5f26c7d30b/68747470733a2f2f7777772e6d6f757365722e636f6d2f696d616765732f61646166727569742f6c72672f323837375f53504c2e6a7067)
 ## Bluetooth Module HC-05 (Slave)
-This HC-05 bluetooth module is configured in the Slave mode. It received the data from the master Arduino's HC-05 connected with the glove and passes it onto the brain of the Quadcopter.
+This HC-05 bluetooth module is configured in the Slave mode. It received the data from the master Arduino's HC-05 connected with the glove and passes it onto the brain of the quadcopter.
 
 ![](https://camo.githubusercontent.com/c47957d1c4d301c7dc37c2f2985d782b74c67a80/687474703a2f2f7777772e726f626f74697374616e2e636f6d2f686330362d73657269616c2d706f72742d626c7565746f6f74682d6d6f64756c652d31323532362d38322d422e6a7067)
