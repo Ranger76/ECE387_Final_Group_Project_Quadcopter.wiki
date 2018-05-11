@@ -1,5 +1,8 @@
 Circuit Schematic
-Conclusion We successfully developed a glove module using the flex sensors and Bluetooth chip connected to an Arduino board that can register the user input through the flexing of the flex sensors and send out programmed signals through the master Bluetooth to the slave Bluetooth on the quadcopter.
+
+The 6 flex sensors on the glove module were connected to 33 kOhms resistors in a simple series connection setup. The 5V Vcc on the Arduino is connected to the further end of the 33 kOhms resistors and the ground on the Arduino is connected to the further end of the flex sensors. Utilizing the simple voltage division between 2 resistors in series and the variable resistance of the flex sensors, the voltage at the shared node between the 33 kOhms resistors and the flex sensors can varied through flexing of the sensors. The voltage at the shared node can be read via the input pins on the Arduino (i.e. pins A0 to A5).
+
+and Bluetooth chip connected to an Arduino board that can register the user input through the flexing of the flex sensors and send out programmed signals through the master Bluetooth to the slave Bluetooth on the quadcopter.
 
 The brushless motor-Bluetooth module embedded on the quadcopter frame was also successfully developed. The slave Bluetooth on the quadcopter is connected to another Arduino, which registers the signal sent to the slave Bluetooth. According to the signal received by the slave Bluetooth, the speed was successfully altered. Moreover, we managed to generate enough thrust to have the quadcopter lift off the ground.
 
