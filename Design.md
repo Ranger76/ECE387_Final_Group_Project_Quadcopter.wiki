@@ -1,6 +1,8 @@
 **Circuit Schematic**
 
+Essentially, the design of the system is to use the Arduino UNO board input pins to read the voltage across the flex sensor as the flex sensor is bent to various angles. The value read will then be used to determine the appropriate signals to the be sent to the quadcopter via Bluetooth. The signals registered on the Arduino UNO board on the quadcopter via Bluetooth will then be used to determine the appropriate speed of the brushless motors.
 
+Note: The standard servo library and functions on the Arduino Library was used to varied the speed of the brushless motor.
 
 **Flex Sensor/Bluetooth (Glove) Module**
 
