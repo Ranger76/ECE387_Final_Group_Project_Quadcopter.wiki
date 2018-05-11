@@ -7,4 +7,4 @@
 ## Quadcopter
 *When the code above sends data, this code will read in data, check if the data is valid, and if it is, change the speed of individual motors.*
 ## Additional Notes
-*Two HC-05 chips were already paired and connected via Configuration Mode.
+*Two HC-05 chips were already paired and connected via Configuration Mode.*
